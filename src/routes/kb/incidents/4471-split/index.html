@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>#4471 · two date bugs merged together</title>
+</head>
+<body>
+  <main>
+    <h1>#4471 · two date bugs merged together</h1>
+    <p><strong>Owner:</strong> kennedy k clifford · <strong>Status:</strong> known · <strong>Reviewed:</strong> 2026-12-07</p>
+    <p>Ticket <code>#4471</code> holds <strong>412 unique reports</strong> (427 rows in the export, with 15 duplicates). They are not one bug: they split into two distinct problems.</p>
+    <ul>
+      <li><strong><code>parser</code> (379 reports):</strong> The shared parser reads dates month-first for day-first tenants. <strong>FIXED</strong> — <code>fix(dates): parse dd/mm for eu locales</code>.</li>
+      <li><strong><code>hint</code> (33 reports):</strong> <code>booking-v3</code> prints an <code>MM/DD/YYYY</code> hint under its date field, so users type month-first and the form reads it day-first. <strong>WON'T FIX</strong> — <code>booking-v3 form retired</code>.</li>
+    </ul>
+    <blockquote>Two bugs, not one. Track and fix <code>parser</code> (379 reports) and <code>hint</code> (33 reports) separately.</blockquote>
+    <p class="stamp">signature: <code>v1.eyJzdWIiOiI1NjE3IiwiYXVkIjoiY2hhbGxlbmdlOndoYXQtaXQtc2hvd3MiLCJpYXQiOjE3OTY2NzQ5MTQsImV4cCI6MTc5Njc2MTMxNH0.3jl8fKtU5yxbxVxL8XYaV89aeivSPHe-87H6ZgeW99c</code></p>
+  </main>
+</body>
+</html>
