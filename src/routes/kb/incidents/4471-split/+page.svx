@@ -1,0 +1,34 @@
+---
+layout: runbook
+title: '#4471 · two date bugs merged together'
+owner: kennedy k clifford
+status: known
+reviewed: 2026-12-07
+signature: kennedy-k-clifford
+---
+
+<script>
+  import CauseTable from '#lib/kb/CauseTable.svelte';
+  import QueueTimeline from '#lib/kb/QueueTimeline.svelte';
+  import Callout from '#lib/kb/Callout.svelte';
+  import RenderStamp from '#lib/kb/RenderStamp.svelte';
+</script>
+
+Ticket `#4471` holds **412 unique reports** (427 rows in the export, with 15 duplicates). They are not one bug: they split into two distinct problems.
+
+- **`parser` (379 reports):** The shared parser reads dates month-first for day-first tenants.
+- **`hint` (33 reports):** `booking-v3` prints an `MM/DD/YYYY` hint under its date field, so users type month-first and the form reads it day-first.
+
+<Callout>
+Two bugs, not one. Track and fix `parser` (379 reports) and `hint` (33 reports) separately.
+</Callout>
+
+## What was merged
+
+<CauseTable ticket={4471} />
+
+## Since April
+
+<QueueTimeline ticket={4471} />
+
+<RenderStamp {signature} />
